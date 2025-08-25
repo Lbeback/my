@@ -81,6 +81,26 @@ $config = new Config([
         'adapter'  => 'File',
         'cacheDir' => BASE_PATH . '/cache/',
     ],
+    
+    'wechat' => [
+        'miniprogram' => [
+            'app_id' => 'your_miniprogram_app_id',
+            'app_secret' => 'your_miniprogram_app_secret',
+            'token' => 'your_miniprogram_token',
+            'encoding_aes_key' => 'your_miniprogram_encoding_aes_key',
+        ],
+        'pay' => [
+            'mch_id' => 'your_mch_id',
+            'key' => 'your_pay_key',
+            'cert_path' => BASE_PATH . '/cert/apiclient_cert.pem',
+            'key_path' => BASE_PATH . '/cert/apiclient_key.pem',
+        ],
+        'template_messages' => [
+            'resume_viewed' => 'template_id_for_resume_viewed',
+            'qualification_approved' => 'template_id_for_qualification_approved',
+            'job_matched' => 'template_id_for_job_matched',
+        ],
+    ],
 ]);
 
 return $config;
